@@ -1,0 +1,6 @@
+flask 
+mss 
+pillow
+qrcode 
+matplotlib
+PyQt5
